@@ -1,0 +1,9 @@
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-2deg) scale(1.03); }
+  50% { transform: rotate(2deg) scale(1.03); }
+}
+.wiggle {
+  display: inline-block;
+  animation: wiggle 1.5s infinite;
+  will-change: transform;
+}
