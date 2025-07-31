@@ -1,4 +1,3 @@
-import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -21,9 +20,7 @@ const Header = () => {
         </Link>
 
         {/* Navigation */}
-        <nav className="flex space-x-4">
-
-        </nav>
+        <nav className="flex space-x-4"></nav>
       </div>
     </header>
   );

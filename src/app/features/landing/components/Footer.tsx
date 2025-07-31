@@ -27,7 +27,7 @@ const Footer = () => (
           <polyline points="22,6 12,13 2,6" />
         </svg>
         <span className="text-sm text-muted-foreground">
-          Need help deciding? We're happy to advise – contact us at&nbsp;
+          {"Need help deciding? We're happy to advise – contact us at"}&nbsp;
           <a
             href="mailto:nerdyspanish@gmail.com"
             className="text-orange-600 hover:text-orange-700 font-medium underline"

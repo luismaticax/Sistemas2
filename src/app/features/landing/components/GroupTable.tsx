@@ -20,8 +20,9 @@ const GroupTable = () => {
                   🚀
                 </span>
                 <p className="text-justify">
-                  Finding good Crosstalk partners is hard. Most people don't
-                  know what Crosstalk is—or they quit quickly.
+                  {
+                    "Finding good Crosstalk partners is hard. Most people don't know what Crosstalk is—or they quit quickly."
+                  }
                 </p>
               </div>
               <div className="flex items-start gap-3">
@@ -29,9 +30,9 @@ const GroupTable = () => {
                   💬
                 </span>
                 <p className="text-justify">
-                  Here, you don't have to explain anything. We've created this
-                  space for people who already know that listening first is the
-                  key to fluency.
+                  {
+                    "Here, you don't have to explain anything. We've created this space for people who already know that listening first is the key to fluency."
+                  }
                 </p>
               </div>
             </CardContent>

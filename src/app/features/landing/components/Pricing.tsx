@@ -12,18 +12,17 @@ import {
 import { CheckIcon } from "lucide-react";
 import React, { useState } from "react";
 import ToggleGroup from "./ToggleGroup";
-import Link from "next/link";
 
 const difficultyOptions: {
   label: string;
   value: "superbeginner" | "beginner" | "intermediate";
 }[] = [
-  { label: "Superbeginner", value: "superbeginner" },
-  { label: "Beginner", value: "beginner" },
-  { label: "Intermediate", value: "intermediate" },
+  { label: 'Superbeginner', value: 'superbeginner' },
+  { label: 'Beginner', value: 'beginner' },
+  { label: 'Intermediate', value: 'intermediate' },
 ];
 
-type Difficulty = "superbeginner" | "beginner" | "intermediate";
+type Difficulty = 'superbeginner' | 'beginner' | 'intermediate';
 
 const linkMap = {
   superbeginner: {

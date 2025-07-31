@@ -41,8 +41,9 @@ export default function Hero() {
                   className="text-xl lg:text-2xl text-shadow-gray-600 leading-relaxed"
                   style={{ textShadow: "0 1px 2px rgba(0,0,0,0.05)" }}
                 >
-                  Join our Crosstalk groups and start understanding real Spanish
-                  with guided, live input—even if you're just starting out.
+                  {
+                    "Join our Crosstalk groups and start understanding real Spanish with guided, live input—even if you're just starting out."
+                  }
                 </p>
               </div>
               <Card className="bg-[#FFF7F1] p-1  border-0 shadow-md rounded-2xl">
