@@ -6,7 +6,7 @@ import "@/app/styles/Hero.style.css";
 export default function Hero() {
   return (
     <>
-      <section className="relative min-h-[60vh] bg-gradient-to-br from-orange-50/30 via-background to-teal-50/30 overflow-hidden flex items-center justify-center py-36">
+      <section className="relative min-h-[60vh] bg-gradient-to-br from-orange-50/30 via-background to-teal-50/30 overflow-hidden flex items-center justify-center pt-30 pb-16">
         {/* Fondo decorativo */}
         <div className="absolute inset-0 pointer-events-none">
           <div className="absolute top-16 left-10 w-56 h-56 bg-gradient-to-br from-primary-200/20 to-primary-300/10 rounded-full blur-3xl" />
@@ -78,7 +78,7 @@ export default function Hero() {
             {/* DERECHA */}
             <div className="flex flex-col items-center justify-start min-h-[300px] w-full lg:w-auto mt-8 lg:mt-0">
               <div
-                className="relative w-full max-w-xs lg:max-w-none lg:w-[400px] h-64 lg:h-96 rounded-3xl shadow-2xl overflow-hidden flex flex-col justify-end"
+                className="relative w-full max-w-[300px] h-96 sm:max-w-[350px] sm:h-[28rem] md:max-w-[400px] md:h-[32rem] lg:max-w-none lg:w-[400px] lg:h-[32rem] rounded-3xl shadow-2xl overflow-hidden flex flex-col justify-end border border-orange-200"
                 style={{ background: "#fff" }}
               >
                 {/* Imagen de fondo */}

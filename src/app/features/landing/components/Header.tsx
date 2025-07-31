@@ -14,7 +14,7 @@ const Header = () => {
             height={80}
             className={`shake`}
           />
-          <span className="text-3xl sm:text-5xl md:text-6xl lg:text-6xl bg-gradient-to-r from-[#FFA05B] to-[#5FE7F7] bg-clip-text text-transparent font-sans drop-shadow-[0_1px_8px_rgba(0,0,0,0.25)]">
+          <span className="text-3xl sm:text-6xl md:text-6xl lg:text-6xl bg-gradient-to-r from-[#FFA05B] to-[#5FE7F7] bg-clip-text text-transparent font-sans drop-shadow-[0_1px_8px_rgba(0,0,0,0.25)]">
             NerdySpanish
           </span>
         </Link>
