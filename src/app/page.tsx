@@ -1,3 +1,11 @@
+export const metadata = {
+  title: "Nerdy Spanish – Learn Spanish the Smart Way",
+  description: "Master Spanish with Nerdy Spanish. Interactive lessons, real-world practice, and a fun community.",
+  alternates: {
+    canonical: "https://nerdyspanish.com/",
+  },
+};
+
 import Header from "@/app/features/landing/components/Header";
 import Hero from "@/app/features/landing/components/Hero";
 import CTAwithLine from "@/app/features/landing/components/CTAwithLine";
