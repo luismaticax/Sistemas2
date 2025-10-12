@@ -14,6 +14,7 @@ type Difficulty = "superbeginner" | "beginner" | "intermediate";
 
 const TryNowFree = () => {
   const [difficulty, setDifficulty] = useState<Difficulty>("beginner");
+  const [hoveredDifficulty, setHoveredDifficulty] = useState<Difficulty | null>(null);
 
   // TODO: Add the actual booking links when provided by user
   const getBookingLink = (level: string) => {
@@ -56,12 +57,13 @@ const TryNowFree = () => {
               rel="noopener noreferrer"
               className={`px-6 py-2 rounded-full font-semibold border transition-all duration-200 text-base cursor-pointer
                 ${
-                  difficulty === option.value
+                  hoveredDifficulty === option.value
                     ? "bg-orange-500 text-white border-orange-500 shadow-lg"
                     : "bg-white text-orange-500 border-orange-300 hover:bg-orange-50"
                 }
               `}
-              onMouseEnter={() => setDifficulty(option.value)}
+              onMouseEnter={() => setHoveredDifficulty(option.value)}
+              onMouseLeave={() => setHoveredDifficulty(null)}
             >
               {option.label}
             </a>
