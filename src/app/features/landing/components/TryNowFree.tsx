@@ -13,8 +13,9 @@ const difficultyOptions: {
 type Difficulty = "superbeginner" | "beginner" | "intermediate";
 
 const TryNowFree = () => {
-  const [difficulty, setDifficulty] = useState<Difficulty>("beginner");
-  const [hoveredDifficulty, setHoveredDifficulty] = useState<Difficulty | null>(null);
+  const [hoveredDifficulty, setHoveredDifficulty] = useState<Difficulty | null>(
+    null
+  );
 
   // TODO: Add the actual booking links when provided by user
   const getBookingLink = (level: string) => {
