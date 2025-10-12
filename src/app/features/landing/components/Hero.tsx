@@ -24,9 +24,9 @@ export default function Hero() {
                       "0 2px 4px rgba(0,0,0,0.08), 0 4px 16px rgba(255,122,89,0.12)",
                   }}
                 >
-                  Want to practice{" "}
+                  Learn Spanish with{" "}
                   <span
-                    className="font-jakarta bg-gradient-to-r from-orange-500 via-green-400 to-blue-500 bg-clip-text text-transparent drop-shadow-xl wiggle"
+                    className="bg-gradient-to-r from-orange-500 via-green-400 to-blue-500 bg-clip-text text-transparent drop-shadow-xl wiggle"
                     style={{
                       textShadow:
                         "0 1.5px 8px rgba(78,205,196,0.18), 0 4px 16px rgba(255,122,89,0.18)",
@@ -35,7 +35,6 @@ export default function Hero() {
                   >
                     Crosstalk
                   </span>{" "}
-                  but can’t find a consistent partner?
                 </h1>
                 <p
                   className="text-xl lg:text-2xl text-shadow-gray-600 leading-relaxed"
@@ -86,6 +85,8 @@ export default function Hero() {
                   src="/hero-background.png"
                   alt="Crosstalk chat background"
                   fill
+                  priority
+                  sizes="(max-width: 640px) 300px, (max-width: 768px) 350px, (max-width: 1024px) 400px, 400px"
                   className="object-cover"
                   style={{ zIndex: 1 }}
                 />

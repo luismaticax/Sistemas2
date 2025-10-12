@@ -21,7 +21,7 @@ const CTAwithLine = () => {
           }
         }}
       >
-        Get Started Today
+        or book your next regular session here.
         <ArrowRight className="transition-transform group-hover:translate-x-1" />
       </Button>
       {/* Línea horizontal a la derecha del botón */}

@@ -1,6 +1,7 @@
 export const metadata = {
   title: "Nerdy Spanish – Learn Spanish the Smart Way",
-  description: "Master Spanish with Nerdy Spanish. Interactive lessons, real-world practice, and a fun community.",
+  description:
+    "Master Spanish with Nerdy Spanish. Interactive lessons, real-world practice, and a fun community.",
   alternates: {
     canonical: "https://nerdyspanish.com/",
   },
@@ -13,6 +14,7 @@ import GroupTable from "@/app/features/landing/components/GroupTable";
 import Difficulty from "./features/landing/components/Difficulty";
 import Expectation from "./features/landing/components/Expectation";
 import Pricing from "./features/landing/components/Pricing";
+import TryNowFree from "./features/landing/components/TryNowFree";
 import Footer from "./features/landing/components/Footer";
 
 export default function Home() {
@@ -20,11 +22,13 @@ export default function Home() {
     <>
       <Header />
       <Hero />
+      <TryNowFree />
       <CTAwithLine />
       <GroupTable />
       <Difficulty />
       <Expectation />
       <Pricing />
+
       <Footer />
     </>
   );

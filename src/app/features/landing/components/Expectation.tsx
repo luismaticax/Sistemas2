@@ -1,11 +1,3 @@
-import { Plus_Jakarta_Sans } from "next/font/google";
-
-const jakarta = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-jakarta",
-});
-
 const timelineItems = [
   {
     title: "Natural Understanding",
@@ -33,7 +25,7 @@ const timelineItems = [
 const Expectation = () => {
   return (
     <section
-      className={`py-16 max-w-4xl mx-auto px-4 ${jakarta.variable} font-sans`}
+      className={`py-16 max-w-4xl mx-auto px-4 font-sans`}
     >
       <h2 className="text-4xl font-bold text-center mb-12 bg-gradient-to-r from-orange-500 to-red-500 bg-clip-text text-transparent p-4">
         What can you expect?

@@ -1,5 +1,4 @@
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
-import { Separator } from "@/components/ui/separator";
 
 const GroupTable = () => {
   return (
@@ -38,12 +37,6 @@ const GroupTable = () => {
             </CardContent>
           </Card>
         </div>
-
-        {/* Divisor decorativo (solo en desktop) */}
-        <Separator
-          orientation="vertical"
-          className="hidden md:block absolute left-1/2 top-0 bottom-0 -translate-x-1/2 h-full bg-gradient-to-b from-transparent via-gray-200 to-transparent"
-        />
 
         {/* Columna Derecha - Solución */}
         <div className="w-full md:w-1/2 bg-gradient-to-br from-green-50 to-white p-4 flex flex-col justify-center rounded-3xl shadow-xl border transition-transform duration-300 group hover:scale-105 hover:shadow-2xl cursor-default">

@@ -7,7 +7,7 @@ import React from "react";
 const Footer = () => (
   <footer className="bg-orange-50 border-t border-orange-100">
     <div className="w-full h-0.5 bg-gradient-to-r from-amber-400 via-orange-400 to-amber-400 mb-2"></div>
-    <div className="container mx-auto px-4 md:px-6 2xl:max-w-[1400px] py-6 flex flex-col items-center gap-2 text-center">
+    <div className="container mx-auto px-4 md:px-6 2xl:max-w-[1400px] py-3 flex flex-col items-center gap-1 text-center">
       <span className="text-sm text-muted-foreground font-medium">
         © 2025 NerdySpanish
       </span>
