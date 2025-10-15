@@ -96,9 +96,9 @@ const Pricing = () => {
               }`}
             >
               <CardHeader className="text-center pb-2 pt-4 px-3">
-                <CardTitle className="text-xl font-bold text-foreground mb-2">
+                <h3 className="text-xl font-bold text-foreground mb-2 leading-none">
                   Single Lesson
-                </CardTitle>
+                </h3>
                 <div className="flex items-baseline justify-center gap-2 mb-1">
                   <span className="text-3xl font-bold bg-gradient-to-r from-amber-600 to-orange-500 bg-clip-text text-transparent">
                     $10
@@ -169,9 +169,9 @@ const Pricing = () => {
               </div>
 
               <CardHeader className="text-center pb-2 pt-6 px-3 relative z-10">
-                <CardTitle className="text-xl font-bold text-foreground mb-2">
+                <h3 className="text-xl font-bold text-foreground mb-2 leading-none">
                   4-Session Pack
-                </CardTitle>
+                </h3>
                 <div className="flex items-baseline justify-center gap-2 mb-1">
                   <span className="text-3xl font-bold bg-gradient-to-r from-amber-600 to-orange-500 bg-clip-text text-transparent">
                     $30

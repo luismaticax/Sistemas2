@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Nerdy Spanish – Learn Spanish the Smart Way",
+  title: "Spanish Crosstalk - Nerddy Spanish: Learn the Smart Way",
   description:
     "Master Spanish with Nerdy Spanish. Interactive lessons, real-world practice, and a fun community.",
   alternates: {
