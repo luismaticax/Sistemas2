@@ -10,9 +10,9 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Learn Spanish with Nerddy | Crosstalk",
+  title: "NerdySpanish Crosstalk - Learn Spanish Through Comprehensible Input",
   description:
-    "I'm Nerddy | Crosstalk, an online spanish teacher also on italki, and can help you improve your spanish skills according to your goals.",
+    "Master Spanish with NerdySpanish's Crosstalk method. Learn through live comprehensible input conversations - speak English while hearing Spanish. Perfect for beginners and intermediate learners.",
 };
 
 export default function RootLayout({

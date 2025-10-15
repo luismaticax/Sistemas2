@@ -57,7 +57,7 @@ export default function Hero() {
                     </div>
                     <div className="space-y-2">
                       <h2 className="text-lg font-semibold text-gray-900">
-                        How it works:
+                        How NerdySpanish Crosstalk Works:
                       </h2>
                       <p className="text-gray-700 leading-relaxed">
                         <strong style={{ color: "#FF7A59" }}>
