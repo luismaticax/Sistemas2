@@ -9,12 +9,6 @@ const jakarta = Plus_Jakarta_Sans({
   variable: "--font-jakarta",
 });
 
-export const metadata: Metadata = {
-  title: "NerdySpanish Crosstalk - Learn Spanish Through Comprehensible Input",
-  description:
-    "Master Spanish with NerdySpanish's Crosstalk method. Learn through live comprehensible input conversations - speak English while hearing Spanish. Perfect for beginners and intermediate learners.",
-};
-
 export default function RootLayout({
   children,
 }: Readonly<{

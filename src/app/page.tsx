@@ -1,7 +1,7 @@
 export const metadata = {
-  title: "Spanish Crosstalk - Nerddy Spanish: Learn the Smart Way",
+  title: "NerdySpanish Crosstalk - Learn Spanish Through Comprehensible Input",
   description:
-    "Master Spanish with Nerdy Spanish. Interactive lessons, real-world practice, and a fun community.",
+    "Master Spanish with NerdySpanish's Crosstalk method. Learn through live comprehensible input conversations - speak English while hearing Spanish. Perfect for beginners and intermediate learners.",
   alternates: {
     canonical: "https://nerdyspanish.com/",
   },
