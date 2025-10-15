@@ -7,7 +7,6 @@ import {
   CardDescription,
   CardFooter,
   CardHeader,
-  CardTitle,
 } from "@/components/ui/card";
 import { CheckIcon } from "lucide-react";
 import React, { useState, useEffect } from "react";
